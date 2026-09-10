@@ -1,0 +1,9 @@
+.venv
+.env*
+alembic*
+
+.venv/
+venv/
+__pycache__/
+node_modules/
+*.pyc
